@@ -13,6 +13,8 @@ A language model that answers from search results trusts whatever the search han
 
 **[Project page](https://nadercr7.github.io/CRAG/)** · **[Explainer](https://nadercr7.github.io/CRAG/explainer.html)** (English and Egyptian Arabic) · **[Slides](https://nadercr7.github.io/CRAG/slides.html)** · **[Results report](results/report.md)**
 
+[Case study](https://nadercr7.github.io/work/CRAG/) · Read the **supportive** row alongside the missing-evidence results. A lower unsupported-answer rate can come at the cost of correct answers.
+
 ## Results
 
 Tested once on 300 held-out HotpotQA questions, each asked three ways: with the gold paragraphs (supportive), with them removed (missing), and with the answer swapped for a wrong one inside them (misleading). Every setup uses the same answer model, Qwen3-4B-Instruct.
